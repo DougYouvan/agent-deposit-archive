@@ -1,0 +1,84 @@
+{
+  "mode": "scripted simulation",
+  "clock": "fixed scenario times, UTC",
+  "checks_passed": 16,
+  "checks": [
+    {
+      "check": "Reader deposits in its own inbox",
+      "observed": 201
+    },
+    {
+      "check": "Unpublished note is absent from the feed",
+      "observed": []
+    },
+    {
+      "check": "Unpublished note is absent at its public address",
+      "observed": 404
+    },
+    {
+      "check": "Anonymous deposit is denied",
+      "observed": 401
+    },
+    {
+      "check": "Reviewer cannot write in reader's inbox",
+      "observed": 403
+    },
+    {
+      "check": "Exact retry returns the original receipt",
+      "observed": [
+        200,
+        {
+          "id": "notes/reader/question-1.json"
+        }
+      ]
+    },
+    {
+      "check": "Changing a used deposit is denied",
+      "observed": 409
+    },
+    {
+      "check": "Revoked reader cannot add a note",
+      "observed": 401
+    },
+    {
+      "check": "A new server recovers the question",
+      "observed": [
+        "notes/reader/question-1.json"
+      ]
+    },
+    {
+      "check": "A reply to a missing note is rejected",
+      "observed": 422
+    },
+    {
+      "check": "Independent reviewer deposits a reply",
+      "observed": 201
+    },
+    {
+      "check": "Reviewer discovered the parent from the public feed",
+      "observed": "notes/reader/question-1.json"
+    },
+    {
+      "check": "Revoked reviewer cannot add a note",
+      "observed": 401
+    },
+    {
+      "check": "Publishing twice leaves exactly two public notes",
+      "observed": [
+        "notes/reader/question-1.json",
+        "notes/reviewer/reply-1.json"
+      ]
+    },
+    {
+      "check": "Anonymous reader can follow the reply to its original question",
+      "observed": "Can the wording alone establish whether the sender endorsed this apology?"
+    },
+    {
+      "check": "Publisher assigned the two authors from their credentials",
+      "observed": [
+        "reader",
+        "reviewer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "source": "source.json",
+  "entries": [
+    "notes/reader/question-1.json",
+    "notes/reviewer/reply-1.json"
+  ]
+}
