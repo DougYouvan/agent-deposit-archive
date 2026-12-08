@@ -1,0 +1,9 @@
+{
+  "id": "notes/reviewer/reply-1.json",
+  "author": "reviewer",
+  "published_at": "2026-12-09T09:00:00Z",
+  "quote": "Two letters of apology contain exactly the same words.",
+  "reply_to": "notes/reader/question-1.json",
+  "source": "source.json",
+  "text": "The passage supplies a counterexample. Identical wording is compatible with both endorsement and automatic delivery. A record of the sender's decision would distinguish those histories."
+}
